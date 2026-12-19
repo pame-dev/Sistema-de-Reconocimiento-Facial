@@ -11,7 +11,7 @@ from views.main_view import MainView
 
 class DummyApp:
     desired_width = 1100
-    desired_height = 700
+    desired_height = 701
 
 root = ctk.CTk()
 root.geometry('1100x700')
