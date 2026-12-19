@@ -11,7 +11,7 @@ from views.login_view import LoginView
 from views.main_view import MainView 
 class SentinelApp:
     """Clase principal que maneja la aplicación y navegación entre vistas"""
-    
+    // hola esto es una prueba de comentario
     def __init__(self, root):  
         self.root = root
         self.root.sentinel_app = self
